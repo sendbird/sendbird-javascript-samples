@@ -11,6 +11,8 @@ Sendbird React-Native sample using [Sendbird SDK](https://github.com/sendbird/Se
 - [XCode Command Line Tools](https://facebook.github.io/react-native/docs/getting-started.html#xcode)
 - [Android Studio](https://developer.android.com/studio/) (+Android SDK/Google API)
 
+If you use your own Sendbird application, [allow the sample to connect](../../README.md#allow-the-samples-to-connect) before you run it.
+
 ## Run the sample
 
 1. Install React Native CLI

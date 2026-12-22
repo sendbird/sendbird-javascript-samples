@@ -38,7 +38,9 @@ The minimum requirements for UIKit for React are:
 
 The `App` component is a collection of all UIKit components you need to implement chat. This is included in all core component samples, so be sure to set your own APP_ID, USER_ID, and NICKNAME in  `const.js` in each to customize your sample. On the [CodeSandbox](https://codesandbox.io/s/1-1-using-sendbird-app-9xum5) link, you will see that the props of the `App` component refer to use the values of the correspondings of `const.js` for initialization. 
 
-Try setting your own by downloading the Sendbird sample.
+Try setting your own by downloading the Sendbird sample. To run a downloaded sample, rename `.env.example` to `.env` in the sample folder, and set your `APP_ID` in `.env` instead of `const.js`.
+
+If you use your own Sendbird application, [allow the sample to connect](../../README.md#allow-the-samples-to-connect) before you run it.
 
 ```javascript
 import { App as SendbirdApp } from 'sendbird-uikit'

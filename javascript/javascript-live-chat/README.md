@@ -24,7 +24,7 @@ You can try out a live demo from the link [here](https://sample.sendbird.com/liv
 ```
 
 
-If you use your own Sendbird application, [allow the sample to connect](../../README.md#allow-the-samples-to-connect) before you run it. This sample doesn't list users, so it needs only the **Access token permission** step.
+If you use your own Sendbird application, [allow the sample to connect](../../README.md#allow-the-samples-to-connect) before you run it. This sample doesn't list users, so it needs only the **Access token permission** step. If you use the Sendbird CLI, skip the `sdk-acl` command.
 
 ## Customizing the sample
 If you refresh your browser window, you need to reconnect to SendBird. To retain connection on browser refresh, you must implement an appropriate `event handler`.

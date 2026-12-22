@@ -10,10 +10,19 @@
 
 <br />
 
-## 🔒 Security tip
-When a new Sendbird application is created in the dashboard the default security settings are set permissive to simplify running samples and implementing your first code.
+## Allow the samples to connect
+New Sendbird applications block the following by default. These samples need them, so turn them on in a **test application**.
 
-Before launching make sure to review the security tab under ⚙️ Settings -> Security, and set Access token permission to Read Only or Disabled so that unauthenticated users can not login as someone else. And review the Access Control lists. Most apps will want to disable "Allow retrieving user list" as that could expose usage numbers and other information.
+In the [Sendbird Dashboard](https://dashboard.sendbird.com), select your application, go to **Settings > Application > Security**, and change:
+
+1. **Access token permission**: select **Read & Write**, so the samples can log in with only a user ID.
+2. **Access control list**: turn on **Allow retrieving user list**, so the samples can show users to invite.
+
+Select **Save** in each section.
+
+A user who has been issued a token always needs it, so log in with a user ID that has none.
+
+> **Warning**: With these settings, anyone who has your application ID can log in as any user who has no token, and can list your users. Don't use them in production. Select **Deny login**, turn off **Allow retrieving user list**, and authenticate users with a token.
 
 ## Introduction
 

@@ -11,6 +11,8 @@ You can try out a live demo from the link [here](https://sample.sendbird.com/bas
 > If you want to legacy basic sample used jQuery, you can find the [Legacy tag](https://github.com/sendbird/SendBird-JavaScript/tree/Legacy(WebBasic)). 
 
 
+If you use your own Sendbird application, [allow the sample to connect](../../README.md#allow-the-samples-to-connect) before you run it.
+
 ## Run the sample
 1. Install packages
 

@@ -24,10 +24,12 @@ You can try out a live demo from the link [here](https://sample.sendbird.com/wid
 ```
 
 
+If you use your own Sendbird application, [allow the sample to connect](../../README.md#allow-the-samples-to-connect) before you run it.
+
 ## Customizing the widget
 If you refresh your browser window, you need to reconnect to SendBird. To retain connection on browser refresh, you must implement an appropriate `event handler`. 
 
-If you wish to issue an `access_token` for your user, modify the `connect function` in `src/sendbird.js`.  
+To log in with an access token, pass the token to the SDK in the `connect` function in `src/js/adapter.js`.
 
 > Require that you have Node v8.x+ installed.
 
@@ -113,7 +115,7 @@ sbWidget.showChannel(channelUrl);
                 |-- chat-section.js         - chat element
             |-- consts.js                   - const variables
             |-- utils.js                    - util functions
-            |-- sendbird.js                 - sendbird functions
+            |-- adapter.js                  - sendbird functions
             |-- widget.js                   - widget functions
         |-- scss
             |-- mixins 

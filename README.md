@@ -11,7 +11,7 @@
 <br />
 
 ## Allow the samples to connect
-New Sendbird applications block the following by default. These samples need them, so turn them on in a **test application**.
+For security, new Sendbird applications turn off two things by default: logging in without an access token, and retrieving the user list. These samples need both, so turn them on only in a **test application**.
 
 In the [Sendbird Dashboard](https://dashboard.sendbird.com), select your application, go to **Settings > Application > Security**, and change:
 
@@ -19,6 +19,17 @@ In the [Sendbird Dashboard](https://dashboard.sendbird.com), select your applica
 2. **Access control list**: turn on **Allow retrieving user list**, so the samples can show users to invite.
 
 Select **Save** in each section.
+
+Or use the [Sendbird CLI](https://tools.docs.sendbird.com/readme/quickstart) 0.7.0 or later, which requires Node.js 22.23.4+ (22.x) or 24.22.1+ (24.x). In `sendbird setup`, select your **test application** and save it as the default, because the next commands change that application.
+
+```bash
+npm install -g @sendbird/cli@latest
+sendbird setup
+sendbird app auth-policy set --guest-user-policy 0 --yes
+sendbird app sdk-acl set --allow-user-list-from-sdk true --yes
+```
+
+To turn them off again, run the last two commands with `--guest-user-policy 2` and `--allow-user-list-from-sdk false`.
 
 A user who has been issued a token always needs it, so log in with a user ID that has none.
 

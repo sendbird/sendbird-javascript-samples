@@ -40,7 +40,7 @@ The `App` component is a collection of all UIKit components you need to implemen
 
 Try setting your own by downloading the Sendbird sample. To run a downloaded sample, rename `.env.example` to `.env` in the sample folder, and set your `APP_ID` in `.env` instead of `const.js`.
 
-If you use your own Sendbird application, [allow the sample to connect](../../README.md#allow-the-samples-to-connect) before you run it.
+This sample uses SDK v3 and may not work with a new Sendbird application. For a new project, [use the v4 samples](../../README.md#use-the-v4-samples-for-new-projects).
 
 ```javascript
 import { App as SendbirdApp } from 'sendbird-uikit'

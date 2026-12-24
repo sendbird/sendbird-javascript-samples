@@ -24,7 +24,7 @@ You can try out a live demo from the link [here](https://sample.sendbird.com/wid
 ```
 
 
-If you use your own Sendbird application, [allow the sample to connect](../../README.md#allow-the-samples-to-connect) before you run it.
+This sample uses SDK v3 and may not work with a new Sendbird application. For a new project, [use the v4 samples](../../README.md#use-the-v4-samples-for-new-projects).
 
 ## Customizing the widget
 If you refresh your browser window, you need to reconnect to SendBird. To retain connection on browser refresh, you must implement an appropriate `event handler`. 
